@@ -1,0 +1,14 @@
+.env
+cache/
+dist/
+.vercel/
+node_modules/
+.git/
+.gitignore
+.edge-profile*/
+__pycache__/
+*.pyc
+*.log
+common_words_data.dart
+ecdict.csv
+tts_voices*.html

@@ -1,0 +1,22 @@
+.env
+cache/
+dist/
+.vercel/
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.edge-profile*/
+home.png
+*.log
+
+# temporary build artifacts
+common_words_data.dart
+ecdict.csv
+tts_voices*.html
+tts_tables.txt
+tts_rows.json
+dict_test.json
+lexicon_check.txt
+_inspect_voices.py
+_build_lexicon.py

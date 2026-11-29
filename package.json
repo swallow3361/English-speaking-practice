@@ -1,0 +1,12 @@
+{
+  "name": "echoread-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EchoRead static frontend for Vercel",
+  "scripts": {
+    "build": "node scripts/vercel-build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
